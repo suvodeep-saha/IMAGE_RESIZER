@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Serverless Image Resizer Using AWS
 
 A modern, full-stack React + Vite web application connected to an event-driven AWS Serverless Image Resizer pipeline. Built as a **BCA Academic Project** to demonstrate cloud computing, serverless architecture, event-driven processing, private object storage, image optimization, and CDN delivery.
@@ -188,3 +189,7 @@ Once your API Gateway Invoke URL is ready, the React app builds into static file
    - **Publish Directory:** `dist`
 3. Add the same `VITE_*` environment variables under **Site configuration → Environment variables**.
 4. Deploy, then add your Netlify URL to `aws/s3-input-cors.json` and `ALLOWED_ORIGIN` on the API Lambda.
+=======
+# IMAGE_RESIZER
+serverless image resizer 
+>>>>>>> 73079a2346cb41f0b94a62939afb25b318f40d3d
