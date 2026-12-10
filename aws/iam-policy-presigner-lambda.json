@@ -1,0 +1,36 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowPutToInputBucketOnly",
+      "Effect": "Allow",
+      "Action": [
+        "s3:PutObject"
+      ],
+      "Resource": "arn:aws:s3:::suvo-img-resizer-input-20261202-7391/*"
+    },
+    {
+      "Sid": "AllowCheckResizedOutputObjects",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject"
+      ],
+      "Resource": "arn:aws:s3:::suvo-img-resizer-output-20261202-7391/resized/*"
+    },
+    {
+      "Sid": "AllowListResizedPrefixForClean404",
+      "Effect": "Allow",
+      "Action": [
+        "s3:ListBucket"
+      ],
+      "Resource": "arn:aws:s3:::suvo-img-resizer-output-20261202-7391",
+      "Condition": {
+        "StringLike": {
+          "s3:prefix": [
+            "resized/*"
+          ]
+        }
+      }
+    }
+  ]
+}

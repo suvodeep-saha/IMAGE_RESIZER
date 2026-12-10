@@ -1,0 +1,19 @@
+[
+  {
+    "AllowedHeaders": [
+      "Content-Type"
+    ],
+    "AllowedMethods": [
+      "PUT"
+    ],
+    "AllowedOrigins": [
+      "http://localhost:5173",
+      "https://your-app-domain.vercel.app",
+      "https://your-app-domain.netlify.app"
+    ],
+    "ExposeHeaders": [
+      "ETag"
+    ],
+    "MaxAgeSeconds": 3000
+  }
+]
